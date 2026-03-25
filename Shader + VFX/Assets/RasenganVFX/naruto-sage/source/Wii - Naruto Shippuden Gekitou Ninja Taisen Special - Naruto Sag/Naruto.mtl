@@ -1,0 +1,32 @@
+# Blender 5.0.1 MTL File: 'None'
+# www.blender.org
+
+newmtl nr2_eye.png
+Ns 96.078453
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd nr2_eye.png
+map_Ks nr2_eye.png
+
+newmtl nr2_tex01.png
+Ns 96.078453
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd nr2_tex01.png
+map_Ks nr2_tex01.png
+
+newmtl nr2_tex02.png
+Ns 96.078453
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd nr2_tex02.png
+map_Ks nr2_tex02.png
